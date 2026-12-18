@@ -13,7 +13,9 @@ fn main() {
     loop {
         print_prompt();
 
-        io::stdin().read_line(&mut command).expect("Failed to read line");
+        io::stdin()
+            .read_line(&mut command)
+            .expect("Failed to read line");
 
         match command.trim() {
             ".exit" => break,
